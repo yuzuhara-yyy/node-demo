@@ -1,0 +1,2 @@
+Hello! This is my first Node.js file created using fs module 🚀
+This line was added dynamically!
